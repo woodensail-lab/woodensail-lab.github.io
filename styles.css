@@ -225,7 +225,7 @@ button:focus-visible {
 @media (max-width: 46rem) {
   .stage {
     gap: 2.25rem;
-    padding: 2.5rem 0;
+    padding: 2rem 0;
   }
 
   .project {
