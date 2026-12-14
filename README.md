@@ -1,0 +1,13 @@
+# woodensail-lab.github.io
+
+lab 的展示站：一屏静态页，介绍项目并给出入口。无构建、无依赖。
+
+## 发布
+
+推送到 `main`，仓库 Settings → Pages → Source 选 “Deploy from a branch”，分支 `main`、目录 `/ (root)`。
+
+## 结构
+
+- `index.html` / `styles.css`：页面本体（颜色沿用工具站的 neutral + blue）
+- `shots/`：工具站的真实截图（桌面、手机），`og.png` 为分享图
+- 子路径 `/pdf-tool/` 由 `woodensail-lab/pdf-tool` 仓库的 Pages 项目页提供，两者同 origin
